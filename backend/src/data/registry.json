@@ -1,0 +1,16 @@
+{
+  "payload": {
+    "version": "1.0.0",
+    "expiresAt": "2026-12-31T23:59:59Z",
+    "officialItems": [
+      "https://portal.fintech-teste.example",
+      "https://fintech-teste.example",
+      "0x71C7656EC7ab88b098defB751B7401B5f6d8976F",
+      "MSG-OFICIAL-2026-9981"
+    ],
+    "revokedItems": [
+      "https://promo-antiga.fintech-teste.example"
+    ]
+  },
+  "signature": "0xd0757eedd5892c43eab3149e4402043d23eba62b2a14328e97a20682fc33a4a73dd94dd6ff29e76f7cb1f927e3a30844b6a9bff31b9b23c5af8a49e49090af271c"
+}
